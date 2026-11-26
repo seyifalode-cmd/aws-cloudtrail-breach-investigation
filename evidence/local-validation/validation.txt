@@ -1,0 +1,24 @@
+# validation/check_project.sh — 2026-11-26T11:37Z — jq-1.7.1-apple, GNU bash, version 3.2.57(1)-release (arm64-apple-darwin26)
+PASS  bash syntax: code/01-install-tools.sh
+PASS  bash syntax: code/02-download-logs.sh
+PASS  bash syntax: code/03-investigate.sh
+PASS  bash syntax: code/role-pivots.sh
+PASS  bash syntax: validation/check_project.sh
+PASS  03-investigate.sh runs
+PASS  timeline.txt has 9 events
+PASS  timeline is sorted oldest first
+PASS  busiest address counted (7 events)
+PASS  suspect IP auto-selected
+PASS  AccessDenied failure listed
+PASS  NoSuchKey failure listed
+PASS  two roles used from suspect IP
+PASS  stolen key flagged across 2 places
+PASS  level3-style key not flagged
+PASS  role pivot shows the same key from service and CLI
+PASS  detection fires on service role + aws-cli (2 events)
+PASS  detection ignores the legitimate Lambda call
+PASS  detection ignores the non-service role
+PASS  source PDF matches manifest
+PASS  all local Markdown links resolve
+
+21 passed, 0 failed

@@ -1,0 +1,5 @@
+.DS_Store
+timeline.txt
+flaws2-logs/
+*.json.gz
+runs/

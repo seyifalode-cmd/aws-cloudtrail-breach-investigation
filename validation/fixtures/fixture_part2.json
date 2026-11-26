@@ -1,0 +1,88 @@
+{
+ "Records": [
+  {
+   "eventVersion": "1.05",
+   "eventTime": "2030-01-01T10:02:00Z",
+   "eventSource": "fixture.amazonaws.com",
+   "eventName": "ListObjects",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.50",
+   "userAgent": "aws-cli/1.16.19 Python/2.7.10 Darwin/17.7.0 botocore/1.12.9",
+   "recipientAccountId": "111122223333",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "arn": "arn:aws:sts::111122223333:assumed-role/webapp/webapp",
+    "accountId": "111122223333",
+    "accessKeyId": "ASIAFIXTUREKEY00001",
+    "sessionContext": {
+     "sessionIssuer": {
+      "type": "Role",
+      "arn": "arn:aws:iam::111122223333:role/service-role/webapp",
+      "accountId": "111122223333"
+     }
+    }
+   }
+  },
+  {
+   "eventVersion": "1.05",
+   "eventTime": "2030-01-01T10:03:00Z",
+   "eventSource": "fixture.amazonaws.com",
+   "eventName": "ListImages",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.50",
+   "userAgent": "aws-cli/1.16.19 Python/2.7.10 Darwin/17.7.0 botocore/1.12.9",
+   "recipientAccountId": "111122223333",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "arn": "arn:aws:sts::111122223333:assumed-role/webapp/webapp",
+    "accountId": "111122223333",
+    "accessKeyId": "ASIAFIXTUREKEY00001",
+    "sessionContext": {
+     "sessionIssuer": {
+      "type": "Role",
+      "arn": "arn:aws:iam::111122223333:role/service-role/webapp",
+      "accountId": "111122223333"
+     }
+    }
+   }
+  },
+  {
+   "eventVersion": "1.05",
+   "eventTime": "2030-01-01T10:04:00Z",
+   "eventSource": "fixture.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.50",
+   "userAgent": "Mozilla/5.0 (Macintosh) FixtureBrowser",
+   "recipientAccountId": "111122223333",
+   "userIdentity": {
+    "type": "AWSAccount",
+    "principalId": "",
+    "accountId": "ANONYMOUS_PRINCIPAL"
+   }
+  },
+  {
+   "eventVersion": "1.05",
+   "eventTime": "2030-01-01T10:06:00Z",
+   "eventSource": "fixture.amazonaws.com",
+   "eventName": "ListBuckets",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.50",
+   "userAgent": "aws-cli/1.16.19 Python/2.7.10 Darwin/17.7.0 botocore/1.12.9",
+   "recipientAccountId": "111122223333",
+   "userIdentity": {
+    "type": "AssumedRole",
+    "arn": "arn:aws:sts::111122223333:assumed-role/helper/task-0001",
+    "accountId": "111122223333",
+    "accessKeyId": "ASIAFIXTUREKEY00003",
+    "sessionContext": {
+     "sessionIssuer": {
+      "type": "Role",
+      "arn": "arn:aws:iam::111122223333:role/helper",
+      "accountId": "111122223333"
+     }
+    }
+   }
+  }
+ ]
+}
